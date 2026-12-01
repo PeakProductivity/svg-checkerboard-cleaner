@@ -1,0 +1,34 @@
+{
+  "name": "svg-checkerboard-cleaner",
+  "version": "1.0.0",
+  "description": "Zero-dependency browser & Node.js detector and border-seeded flood-fill stripper for baked fake-transparency checkerboard backgrounds before PNG-to-SVG vector tracing (VTracer WASM / Potrace).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "png-to-svg",
+    "vtracer",
+    "checkerboard",
+    "transparency",
+    "svg",
+    "webassembly",
+    "canvas",
+    "image-processing",
+    "flood-fill"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PeakProductivity/svg-checkerboard-cleaner.git"
+  },
+  "homepage": "https://apps66.com/png-to-svg"
+}
